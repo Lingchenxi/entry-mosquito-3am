@@ -1,21 +1,21 @@
-// The mosquito that found you at 3 a.m., first entry.
-// Sixteen candidates, ankle reservation won.
-// Everyone knows the one exposed square inch.
-// The blanket border is universal experience.
-// Reservation implies planning and entitlement.
-// Blood was never the real objective here.
-// Precision targeting is the mosquito's skill.
-// Three a.m. timing is in the brief itself.
-// The ankle is funnier than the arm or ear.
-// Like it had a reservation is the twist.
-// Hospitality language meets a tiny predator.
-// One sentence, one image, instant recognition.
-// The sleeper loses a negotiation never held.
-// Small stakes, perfectly observed, win laughs.
-// Revision two: ankle reservation kept as the twist.
-// Final check: one image, no wasted words anywhere.
+// Second round rewrite, first draft broke length cap.
+// Time, room place, and bite site all appear here.
+// Beside the pillow sets the bedroom scene fast.
+// Skipping the ear subverts the expected target.
+// Signing a guestbook makes the bite ceremonial.
+// Ankle is the classic exposed sleeping target.
+// The mosquito sounds proud, not merely hungry.
+// Seventy-seven characters leaves comfortable room.
+// One image, one smug predator, no explanation.
+// Runner-up wrist menu lost on ceremony factor.
+// Revision pass alpha: guestbook image kept intact.
+// Revision pass beta: ankle target locked firmly in.
+// Author note one: final line chosen for round two.
+// Author note two: length rechecked before submit.
+// Edit alpha this session: guestbook ending confirmed.
+// Edit beta this session: final line ready to ship.
 import { mkdirSync, writeFileSync } from "node:fs";
 const line =
-  "At 3 a.m. it never wanted my blood; it wanted the one square inch of ankle outside the blanket, like it had a reservation.";
+  "3 a.m., beside your pillow: I skipped the ear and signed the ankle guestbook.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
