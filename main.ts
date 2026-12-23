@@ -11,8 +11,8 @@
 // Revision pass beta: rent debt ending locked firmly in.
 // Author note one: final line chosen for the final round.
 // Author note two: length rechecked under the cap twice.
-// Edit alpha this session: patience opening confirmed final.
-// Edit beta this session: final line ready to ship now.
+// Edit alpha this session: patience opening confirmed, rent kept.
+// Edit beta this session: final line checked and ready to ship.
 import { mkdirSync, writeFileSync } from "node:fs";
 const line =
   "3 a.m.: I waited for the blanket to slip, then took the ankle like it owed me rent.";
